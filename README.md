@@ -1,8 +1,8 @@
 # Drama Queen Houseplant
 
-[![make.fun](https://img.shields.io/badge/make.fun-FF2A73?style=flat-square&logo=github)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-FF2A73)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Nik0niko/makefun-drama-queen-houseplant/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Nik0niko/makefun-drama-queen-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 One short line in the voice of a neglected houseplant, as dramatic and funny as possible, for the make.fun bounty "Drama Queen Houseplant" (https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3).
 
